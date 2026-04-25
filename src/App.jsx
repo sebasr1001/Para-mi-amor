@@ -13,21 +13,21 @@ O posiblemente me valla para allá para estar contigo y comenzar una nueva avent
 luchar por nuestros sueños, apoyarnos mutuamente, salir adelante juntos y ver crecer nuestro amor
 y nuestra relacion sin importar las dificultades que se presenten.
 
-Te amo y te amo mucho mi chikis trikis 💛`;
+Te amo y te amo mucho mi chikis trikis ❤️`;
 
-const imagenes = ["/foto1.jpeg", 
-                  "/foto2.jpeg", 
-                  "/foto3.jpeg", 
-                  "/foto4.jpeg",
-                  "/foto5.jpeg",
-                  "/foto6.jpeg",
-                  "/foto7.jpeg",
-                  "/foto8.jpeg",
-                  "/foto9.jpeg",
-                  "/foto10.jpeg",
-                  "/foto11.jpeg",
-                  "/foto12.jpeg",
-                  "/foto13.jpeg"];
+const imagenes = ["/foto1.png", 
+                  "/foto2.png", 
+                  "/foto3.png", 
+                  "/foto4.png",
+                  "/foto5.png",
+                  "/foto6.png",
+                  "/foto7.png",
+                  "/foto8.png",
+                  "/foto9.png",
+                  "/foto10.png",
+                  "/foto11.png",
+                  "/foto12.png",
+                  "/foto13.png"];
 
 function App() {
   const [mostrarCarta, setMostrarCarta] = useState(false);
