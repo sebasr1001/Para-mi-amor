@@ -9,22 +9,25 @@ Me llena de orgullo verte crecer y luchar por tus sueños.
 
 No importa el tiempo ni los kilómetros…
 Yo te voy a esperar.
+O posiblemente me valla para allá para estar contigo y comenzar una nueva aventura juntos
+luchar por nuestros sueños, apoyarnos mutuamente, salir adelante juntos y ver crecer nuestro amor
+y nuestra relacion sin importar las dificultades que se presenten.
 
-Te amo 💛`;
+Te amo y te amo mucho mi chikis trikis 💛`;
 
-const imagenes = ["/public/foto1.jpeg", 
-                  "/public/foto2.jpeg", 
-                  "/public/foto3.jpeg", 
-                  "/public/foto4.jpeg",
-                  "/public/foto5.jpeg",
-                  "/public/foto6.jpeg",
-                  "/public/foto7.jpeg",
-                  "/public/foto8.jpeg",
-                  "/public/foto9.jpeg",
-                  "/public/foto10.jpeg",
-                  "/public/foto11.jpeg",
-                  "/public/foto12.jpeg",
-                  "/public/foto13.jpeg"];
+const imagenes = ["/foto1.jpeg", 
+                  "/foto2.jpeg", 
+                  "/foto3.jpeg", 
+                  "/foto4.jpeg",
+                  "/foto5.jpeg",
+                  "/foto6.jpeg",
+                  "/foto7.jpeg",
+                  "/foto8.jpeg",
+                  "/foto9.jpeg",
+                  "/foto10.jpeg",
+                  "/foto11.jpeg",
+                  "/foto12.jpeg",
+                  "/foto13.jpeg"];
 
 function App() {
   const [mostrarCarta, setMostrarCarta] = useState(false);
@@ -91,7 +94,7 @@ function App() {
 
       {/* 🎵 AUDIO */}
       <audio ref={audioRef} loop>
-        <source src="public/audio.mp3" type="audio/mpeg" />
+        <source src="/audio.mp3" type="audio/mpeg" />
       </audio>
 
       {/* HERO */}
